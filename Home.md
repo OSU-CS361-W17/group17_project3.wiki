@@ -15,3 +15,11 @@ As a user, I want there to be two types of ships, Battleship and Submarine, that
 ### Lock Fire And Scan Until All Ships Have Been Placed
 
 As a user, I want the fire and scan abilities to be unusable until I have placed all my ships so that I cannot fire or scan before I have placed all my ships. Once I get done placing all my ships, I should see a message instructing me how to fire and scan on the opponents board, and the buttons should light up so that I know I can hit them.
+
+### Create civilian ships and military ships
+
+As a user, I want there to be different types of ships which will make the game more difficult, and increase the amount of strategy needed to be successful so that I can enjoy the game more. Conversation: There should be two types of ships- civilian ships, and military ships. The civilian ships should be able to be sunk in one hit, and the military ships should not be able to be seen using the scanning feature, except the aircraft-carrier. These types of ships will be two separate child classes which will inherent from the ship class, and will be implemented on the back end of the battleship game.
+
+ 
+
+
