@@ -20,6 +20,13 @@ As a user, I want the fire and scan abilities to be unusable until I have placed
 
 As a user, I want there to be different types of ships which will make the game more difficult, and increase the amount of strategy needed to be successful so that I can enjoy the game more. Conversation: There should be two types of ships- civilian ships, and military ships. The civilian ships should be able to be sunk in one hit, and the military ships should not be able to be seen using the scanning feature, except the aircraft-carrier. These types of ships will be two separate child classes which will inherent from the ship class, and will be implemented on the back end of the battleship game.
 
- 
+### Scan Feature
 
+As a player, I want the ability to scan for enemy ships and be notified whether there is a ship in the surrounding cells so I can have more information to base my fires off of. Conversation: How should we notify the player? We will add a message to the message box that tells the user whether a ship was found or not. How will we know if a ship is found. We will iterate through the possible points being scanned and see if theres a ship there. We will then have to check if that ship has stealth or not.
+
+
+### Keep User From Placing Ship Twice
+
+As a developer, I would like to minimize the need for error checking and user error by eliminating the possibility of placing a ship more than once. Conversation: We could do this by just disabling the radio button for the ship that was just placed. If there was a successful place ship call, the radio button for that ship will become disabled and the radio list for ships will automatically select the next possible ship to place.
+ 
 
