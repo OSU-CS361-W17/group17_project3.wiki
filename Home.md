@@ -1,4 +1,4 @@
-
+## User Stories:
 ### Victory Message
 
 As a player, I want a victory message to display when I sink all my opponent's ships so that I know I have finished the game and beaten my opponent. This victory message should tell me I have won and provide a way for me to restart the game so that I can play again. My opponent and I should not be able to keep playing or continue firing at each others boards once this message is displayed.
@@ -39,4 +39,4 @@ As a player of battle ship I would like to be informed when a ship has been sunk
 ### Reset button
 As a player of battle ship I would like a reset button so i can easily restart the battle ship game. This button will reset the game if I'm in the middle of a game or at the end of a game.
 
-![](https://github.com/GarrettHaley/group17_project3/blob/master/Current%20model.jpg)## User Stories:
+![](https://github.com/GarrettHaley/group17_project3/blob/master/Current%20model.jpg)
