@@ -44,7 +44,7 @@ As a player of battle ship I would like a reset button so i can easily restart t
 ![](https://github.com/GarrettHaley/group17_project3/blob/master/New%20model.jpg)
 
 ### Actual Model (Thomas Noelcke)
-![](https://github.com/tnoelcke/group17_project3/blob/33b974436165259638b6ae5d8fdda014d28071cb/src/Photos/Actual%20Model.jpg) 
+![](https://github.com/tnoelcke/group17_project3/blob/master/src/Photos/Actual%20Model.jpg) 
 
 ### Sequence Diagram (Daniel Schroeder)
 ![](https://github.com/DSchroederOSU/group17_project3/blob/master/UML%20SEQUENCE%20DANIEL%20SCHROEDER.jpg) 
