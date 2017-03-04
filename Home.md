@@ -39,9 +39,9 @@ As a player of battle ship I would like to be informed when a ship has been sunk
 ### Reset button
 As a player of battle ship I would like a reset button so i can easily restart the battle ship game. This button will reset the game if I'm in the middle of a game or at the end of a game.
 ### Old Model (Sam Bonner)
-![](https://github.com/GarrettHaley/group17_project3/blob/master/Current%20model.jpg)
+![](https://github.com/tnoelcke/group17_project3/blob/master/src/Photos/Current%20model.jpg)
 ### New Model Plan (Garrett Haley)
-![](https://github.com/GarrettHaley/group17_project3/blob/master/New%20model.jpg)
+![](https://github.com/tnoelcke/group17_project3/blob/master/src/Photos/New%20model.jpg)
 
 ### Actual Model (Thomas Noelcke)
 ![](https://github.com/tnoelcke/group17_project3/blob/master/src/Photos/Actual%20Model.jpg) 
